@@ -136,6 +136,8 @@ Firefox supports touch inputs by default if it runs on Wayland. However, if you 
 #### Visual Studio Code
 Visual Studio Code uses the command-line switch `--touch-events`. One way to enable this is by editing `/usr/share/applications/code.desktop` and adding the switch to the `Exec` lines. 
 
-This might also work for other Electron-based applications.
+
+## you can try compiling the Kernel manually
+[Compiling Kernel](https://github.com/linux-surface/linux-surface/wiki/Compiling-the-Kernel-from-Source)
 
 Thanks to all the Work done by the [Linux Surface Project](https://github.com/linux-surface/linux-surface/)
